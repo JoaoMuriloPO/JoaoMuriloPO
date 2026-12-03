@@ -6,7 +6,7 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com/?font=Inter&weight=700&size=18&duration=2600&pause=800&color=61DAFB&center=true&vCenter=true&width=900&lines=Analista+de+QA+certificado+ISTQB+CTFL;Automa%C3%A7%C3%A3o+E2E+e+de+API+com+Cypress+e+Robot+Framework;Testando+regras+de+cr%C3%A9dito+e+risco+no+setor+financeiro"
+    src="https://readme-typing-svg.demolab.com/?font=Inter&weight=700&size=18&duration=2600&pause=800&color=61DAFB&center=true&vCenter=true&width=900&lines=Analista+de+QA+certificado+ISTQB+CTFL;Automa%C3%A7%C3%A3o+E2E+e+de+API+com+Cypress+e+Robot+Framework;Testes+funcionais,+regress%C3%A3o+e+de+API+com+foco+em+regras+de+neg%C3%B3cio"
     alt="Texto animado"
   />
 </p>
@@ -27,9 +27,9 @@
 
 ## 🧠 Sobre mim
 
-Sou **Analista de QA Jr** na **iLAB Quality Brasil**, alocado em um cliente do setor financeiro (plataforma de análise de crédito e risco). Sou certificado **ISTQB CTFL** e trabalho com testes manuais e automação E2E, Web e de API.
+Sou **Analista de QA Jr** na **iLAB Quality Brasil**, consultoria especializada em qualidade de software. Sou certificado **ISTQB CTFL** e trabalho com testes manuais e automação E2E, Web e de API.
 
-- 🧪 **No dia a dia:** valido regras e políticas de decisão de crédito, APIs e integrações com fontes de dados
+- 🧪 **No dia a dia:** valido regras de negócio, APIs e integrações em aplicações web
 - 🤖 **Automação:** Cypress (JavaScript/TypeScript) e Robot Framework (Python)
 - ☁️ **Investigação de falhas na AWS:** CloudWatch, Step Functions, S3 e EC2
 - 📋 **Processo:** casos de teste a partir de requisitos e critérios de aceite, BDD (Gherkin) nos refinamentos com PO e devs, bugs no Jira
@@ -75,7 +75,7 @@ Sou **Analista de QA Jr** na **iLAB Quality Brasil**, alocado em um cliente do s
 | Técnicas de teste | Partição de equivalência, valor limite, tabela de decisão e transição de estado |
 | Automação E2E | Cypress (JS/TS) e Robot Framework (Python) |
 | Testes de API | Status code, payload e contrato com Postman e automação |
-| Regras de negócio | Validação de motor de decisão e políticas de crédito |
+| Regras de negócio | Validação de regras parametrizáveis e cenários de decisão |
 | Carga | Testes exploratórios de carga com Locust |
 | Observabilidade | Investigação de falhas com CloudWatch, Step Functions e S3 |
 
